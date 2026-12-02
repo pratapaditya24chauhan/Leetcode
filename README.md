@@ -9,6 +9,7 @@ My practice
 | [0009-palindrome-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0069-sqrtx) |
+| [0171-excel-sheet-column-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0171-excel-sheet-column-number) |
 ## Array
 |  |
 | ------- |
@@ -21,4 +22,8 @@ My practice
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0069-sqrtx) |
+## String
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
