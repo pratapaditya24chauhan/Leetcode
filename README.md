@@ -12,6 +12,7 @@ My practice
 | [0171-excel-sheet-column-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0326-power-of-three](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
 ## Array
 |  |
 | ------- |
@@ -29,8 +30,13 @@ My practice
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0326-power-of-three) |
+## Simulation
+|  |
+| ------- |
+| [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
 <!---LeetCode Topics End-->
