@@ -15,6 +15,7 @@ My practice
 | [0412-fizz-buzz](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0492-construct-the-rectangle) |
+| [0507-perfect-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0507-perfect-number) |
 ## Array
 |  |
 | ------- |
