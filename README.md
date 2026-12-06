@@ -16,6 +16,7 @@ My practice
 | [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0507-perfect-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/2235-add-two-integers) |
 ## Array
@@ -46,4 +47,8 @@ My practice
 | ------- |
 | [0412-fizz-buzz](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
