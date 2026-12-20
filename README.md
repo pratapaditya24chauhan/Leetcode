@@ -42,6 +42,7 @@ My practice
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0171-excel-sheet-column-number](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pratapaditya24chauhan/Leetcode/tree/master/0415-add-strings) |
